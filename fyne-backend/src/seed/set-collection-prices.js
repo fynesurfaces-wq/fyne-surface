@@ -11,6 +11,7 @@ const APPLY = process.argv.includes('--apply');
 const TARGET_SLUGS = [
   'plants',
   'bushes',
+  'bushes-collection-0325',
   'hanging',
   'creepers',
   'hanging-creepers',

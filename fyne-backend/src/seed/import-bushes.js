@@ -18,6 +18,7 @@ const { uploadBuffer, destroy, isConfigured } = require('../services/upload.serv
 
 const APPLY = process.argv.includes('--apply');
 const COLLECTION_SLUG = 'bushes';
+const COLLECTION_SLUG_ALIASES = ['bushes-collection-0325'];
 const CATALOG = require('./bushes-catalog.json');
 const ASSET_DIR = path.join(__dirname, 'assets', 'bushes');
 
@@ -116,7 +117,7 @@ async function importOne(item, collection, uploader) {
 
 async function run() {
   await connectDB();
-  const collection = await Collection.findOne({ slug: COLLECTION_SLUG });
+  const collection = await Collection.findOne({ slug: { $in: [COLLECTION_SLUG, ...COLLECTION_SLUG_ALIASES] } });
   if (!collection) throw new Error(`Collection "${COLLECTION_SLUG}" was not found; no records were changed.`);
 
   const skus = CATALOG.map((item) => item.sku);
