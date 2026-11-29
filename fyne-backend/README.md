@@ -27,11 +27,13 @@ npm run import:bushes                    # dry-run summary
 npm run import:bushes -- --apply         # upload images and import active products
 npm run import:creepers                  # dry-run summary
 npm run import:creepers -- --apply       # upload images and import active products
+npm run price:collections:one-rupee       # dry-run existing collection products
+npm run price:collections:one-rupee -- --apply # set matching database products to INR 1
 ```
 
 It targets the existing `plants` collection and upserts by SKU. New records are
-inactive with zero stock, and the prices come from the supplied FYNE 2024
-catalog; review them in the admin before publishing.
+inactive with zero stock. Product prices in the selected plant, bush, hanging
+creeper and greenwall catalogs are set to INR 1.
 
 The Bushes importer reads `src/seed/bushes-catalog.json` and the SKU-named
 photos in `src/seed/assets/bushes/`. It targets the existing `bushes`

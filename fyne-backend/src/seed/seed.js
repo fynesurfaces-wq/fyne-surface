@@ -62,12 +62,12 @@ const PRODUCTS = [
     stock: 5, tags: ['orchid', 'flowering', 'white', 'tabletop'],
   },
   {
-    collection: 'bushes', name: 'Bush Pack - Design A', sku: 'FS-3026', price: 1550, slug: 'bush-pack-fs-3026',
+    collection: 'bushes', name: 'Bush Pack - Design A', sku: 'FS-3026', price: 1, slug: 'bush-pack-fs-3026',
     specifications: { packSize: 6 },
     stock: 50, tags: ['bush', 'vertical garden', 'green wall'],
   },
   {
-    collection: 'bushes', name: 'Bush Pack - Design B', sku: 'FS-3024', price: 1550, slug: 'bush-pack-fs-3024',
+    collection: 'bushes', name: 'Bush Pack - Design B', sku: 'FS-3024', price: 1, slug: 'bush-pack-fs-3024',
     specifications: { packSize: 6 },
     stock: 50, tags: ['bush', 'vertical garden', 'green wall'],
   },
