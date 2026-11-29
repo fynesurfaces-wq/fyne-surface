@@ -3,6 +3,7 @@
 const env = require('../config/env');
 const logger = require('../utils/logger');
 const nodemailer = require('nodemailer');
+const { Resend } = require('resend');
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
@@ -18,6 +19,22 @@ function button(label, href) {
 
 async function send({ to, subject, html, kind }) {
   try {
+    // Prefer Resend whenever it is configured. BigRock is used for domain/DNS
+    // management; it does not need to handle the application's outgoing mail.
+    if (env.email.apiKey && env.email.from) {
+      const resend = new Resend(env.email.apiKey);
+      const { data, error } = await resend.emails.send({
+        from: env.email.from,
+        to: [to],
+        subject,
+        html,
+      });
+      if (error) throw new Error(error.message || 'Resend email request failed');
+      logger.info('email_sent', { kind, to, provider: 'resend', id: data?.id });
+      return true;
+    }
+
+    // Optional SMTP fallback for deployments that have not configured Resend.
     const smtp = env.email.smtp;
     if (smtp.host && smtp.user && smtp.pass && env.email.from) {
       const transporter = nodemailer.createTransport({ host: smtp.host, port: smtp.port, secure: smtp.secure, auth: { user: smtp.user, pass: smtp.pass } });
@@ -25,20 +42,8 @@ async function send({ to, subject, html, kind }) {
       logger.info('email_sent', { kind, to, provider: 'smtp' });
       return true;
     }
-    if (!env.email.apiKey || !env.email.from) {
-      logger.warn('email_skipped_not_configured', { kind, to });
-      return false;
-    }
-    const response = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${env.email.apiKey}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from: env.email.from, to: [to], subject, html }),
-      signal: AbortSignal.timeout(10000),
-    });
-    const result = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(result.message || `Resend request failed (${response.status})`);
-    logger.info('email_sent', { kind, to, provider: 'resend' });
-    return true;
+    logger.warn('email_skipped_not_configured', { kind, to });
+    return false;
   } catch (error) {
     logger.error('email_send_failed', { kind, to, message: error.message });
     return false;
