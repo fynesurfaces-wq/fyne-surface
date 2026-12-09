@@ -17,7 +17,7 @@ import { InstagramReels } from '@/components/home/InstagramReels';
 export const revalidate = 0; // Product and collection imagery updates should appear on the next request.
 
 export const metadata: Metadata = {
-  title: { absolute: 'Artificial Plants & Green Walls in India | FYNE SURFACES' },
+  title: { absolute: 'Artificial Plants & Green Walls in India | FYNE surfaces' },
   description: 'Shop artificial plants, decorative trees, green wall panels and vertical garden products in India. Compare styles, specifications, prices and availability at FYNE SURFACES.',
   alternates: { canonical: '/' },
 };

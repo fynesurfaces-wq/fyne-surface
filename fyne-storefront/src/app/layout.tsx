@@ -18,7 +18,7 @@ export const revalidate = 0;
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = await getSettings();
-  const name = s?.storeName || 'FYNE SURFACES';
+  const name = s?.storeName || 'FYNE surfaces';
   const title = s?.seo?.defaultMetaTitle || `${name} | Premium Artificial Plants & Vertical Gardens`;
   const description =
     s?.seo?.defaultMetaDescription ||
@@ -52,7 +52,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           data={{
             '@context': 'https://schema.org',
             '@type': 'WebSite',
-            name: settings?.storeName || 'FYNE SURFACES',
+            name: settings?.storeName || 'FYNE surfaces',
             url: SITE_URL,
             potentialAction: { '@type': 'SearchAction', target: `${SITE_URL}/search?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
           }}
