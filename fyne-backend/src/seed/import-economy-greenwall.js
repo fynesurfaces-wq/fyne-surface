@@ -23,14 +23,14 @@ function contentFor(item) {
   const safeSize = escapeHtml(item.size);
   const safeCoverage = escapeHtml(item.coverage);
   const shortDescription = `${productLabel} (${item.catalogCode}) is an indoor artificial wall panel. Size ${item.size}; coverage ${item.coverage}.`;
-  const description = `<p>${safeName} is part of the FYNE SURFACES Economy Greenwall collection.</p><p>Catalog code: ${safeCode}. Size: ${safeSize}. Coverage: ${safeCoverage}. Application: indoor use.</p>`;
-  const imageAlt = `${productLabel}, indoor artificial wall panel ${item.size}, FYNE SURFACES`;
+  const description = `<p>${safeName} is part of the FYNE surfaces Economy Greenwall collection.</p><p>Catalog code: ${safeCode}. Size: ${safeSize}. Coverage: ${safeCoverage}. Application: indoor use.</p>`;
+  const imageAlt = `${productLabel}, indoor artificial wall panel ${item.size}, FYNE surfaces`;
   return {
     shortDescription, description, imageAlt,
     tags: ['artificial plants', 'economy greenwall', 'indoor wall plants', 'vertical garden'],
     seo: {
-      metaTitle: `${item.catalogCode} | FYNE SURFACES`.slice(0, 70),
-      metaDescription: `Shop ${productLabel} by FYNE SURFACES. 16 x 24 inch indoor panel, approximately 2.6 sq ft coverage. Artificial plants in Mumbai.`.slice(0, 170),
+      metaTitle: `${item.catalogCode} | FYNE surfaces`.slice(0, 70),
+      metaDescription: `Shop ${productLabel} by FYNE surfaces. 16 x 24 inch indoor panel, approximately 2.6 sq ft coverage. Artificial plants in Mumbai.`.slice(0, 170),
       keywords: ['artificial plants in Mumbai', 'economy greenwall', '16 x 24 artificial wall panel', 'indoor wall plants', item.catalogCode.toLowerCase()],
     },
     faqs: [
@@ -98,11 +98,11 @@ async function run() {
   collection.set({
     name: COLLECTION_NAME,
     slug: COLLECTION_SLUG,
-    description: '<p>Shop FYNE SURFACES Economy Greenwall panels in 16 x 24 inch format. Each piece covers approximately 2.6 sq ft and is catalogued for indoor use. Check individual product listings for code, price and variant details.</p>',
+    description: '<p>Shop FYNE surfaces Economy Greenwall panels in 16 x 24 inch format. Each piece covers approximately 2.6 sq ft and is catalogued for indoor use. Check individual product listings for code, price and variant details.</p>',
     isActive: true,
     seo: {
-      metaTitle: 'Economy Greenwall Collection | FYNE SURFACES',
-      metaDescription: 'Shop 16 x 24 inch indoor artificial wall panels with approximately 2.6 sq ft coverage per piece. Artificial plants in Mumbai from FYNE SURFACES.',
+      metaTitle: 'Economy Greenwall Collection | FYNE surfaces',
+      metaDescription: 'Shop 16 x 24 inch indoor artificial wall panels with approximately 2.6 sq ft coverage per piece. Artificial plants in Mumbai from FYNE surfaces.',
       keywords: ['artificial plants in Mumbai', 'economy greenwall', '16 x 24 artificial wall panels', 'indoor wall plants'],
     },
   });
@@ -116,7 +116,7 @@ async function run() {
   if (!collection.coverImage) {
     const cover = await Product.findOne({ collection: collection._id, 'images.0': { $exists: true } }).sort({ createdAt: 1 }).select('images').lean();
     const firstImage = cover?.images?.[0];
-    if (firstImage) collection.coverImage = { url: firstImage.url, alt: 'Economy artificial wall panel from FYNE SURFACES' };
+    if (firstImage) collection.coverImage = { url: firstImage.url, alt: 'Economy artificial wall panel from FYNE surfaces' };
     await collection.save();
   }
   console.table(results);

@@ -4,8 +4,8 @@ import { Providers } from '@/providers/Providers';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: { default: 'FYNE SURFACES Admin', template: '%s · FYNE Admin' },
-  description: 'FYNE SURFACES — Premium Vertical Garden admin panel',
+  title: { default: 'FYNE surfaces Admin', template: '%s · FYNE Admin' },
+  description: 'FYNE surfaces — Premium Vertical Garden admin panel',
   robots: { index: false, follow: false },
 };
 

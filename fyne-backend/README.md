@@ -1,6 +1,6 @@
-# FYNE SURFACES — Backend API & Admin Backend
+# FYNE surfaces — Backend API & Admin Backend
 
-Node.js + Express + MongoDB (Mongoose) backend for the **FYNE SURFACES / Premium Vertical Garden** artificial-plant store. It covers:
+Node.js + Express + MongoDB (Mongoose) backend for the **FYNE surfaces / Premium Vertical Garden** artificial-plant store. It covers:
 
 - a Shopify-style admin backend: Home, Orders, Products, Customers, Growth, Discounts, Content, Markets, Analytics, Leads, Sales channels (Agentic and Online Store), Apps and Settings
 - a public storefront API
@@ -183,7 +183,7 @@ To plug in **Razorpay or Stripe**, add a class that extends `PaymentGateway`, re
 
 - Set `REDIS_URL` to the connection URL from your Redis provider (use its TLS URL in production). It backs product/collection response caching and shared API rate limits. Product and collection list responses cache for one hour; detail recommendations bypass Redis. Admin catalog/inventory changes clear affected cache namespaces. `/health` returns `503` until MongoDB and Redis are both available.
 - Outgoing mail is optional. Without a provider, account registration, login, checkout, order tracking, and password changes from Account settings continue to work. Configure `RESEND_API_KEY` + `EMAIL_FROM` to send through Resend (preferred), or SMTP + `EMAIL_FROM` as a fallback. Set `CONTACT_TO_EMAIL` for contact-form notifications and `ORDER_NOTIFICATION_EMAIL` for internal new-COD-order alerts. Contact submissions remain available in Admin → Contact Messages.
-- For a domain registered or managed at BigRock, add the exact sending-domain DNS records shown in Resend (typically DKIM and SPF) in BigRock's DNS manager, then wait for Resend to verify the domain. Use a sender such as `FYNE SURFACES <orders@yourdomain.com>` only after verification. Do not replace existing BigRock MX records unless you are also moving inbound email; Resend's sending setup does not require moving your mailbox.
+- For a domain registered or managed at BigRock, add the exact sending-domain DNS records shown in Resend (typically DKIM and SPF) in BigRock's DNS manager, then wait for Resend to verify the domain. Use a sender such as `FYNE surfaces <orders@yourdomain.com>` only after verification. Do not replace existing BigRock MX records unless you are also moving inbound email; Resend's sending setup does not require moving your mailbox.
 - `IMAGEKIT_PRIVATE_KEY`, `IMAGEKIT_PUBLIC_KEY` and `IMAGEKIT_URL_ENDPOINT` are required for admin media uploads. These are obtained from the ImageKit dashboard.
 - HTTP requests are emitted as Morgan JSON lines; backend events and errors use JSON structured logs. Production API errors never include stack traces.
 - Phase 5 is intentionally not implemented. The planned coupon, verified-review, and advanced-search architecture is documented in `docs/PHASE_5_ECOMMERCE_ARCHITECTURE.md`.

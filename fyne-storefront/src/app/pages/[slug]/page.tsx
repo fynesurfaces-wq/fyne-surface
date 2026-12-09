@@ -20,14 +20,14 @@ export const revalidate = 600;
  * Until a page is published there, the core pages show a minimal holding view
  * (noindex) instead of a 404 — policy text is never invented here.
  */
-const CORE: Record<string, string> = { about: 'About FYNE SURFACES', contact: 'Contact us', 'shipping-policy': 'Shipping Policy' };
+const CORE: Record<string, string> = { about: 'About FYNE surfaces', contact: 'Contact us', 'shipping-policy': 'Shipping Policy' };
 
 type Props = { params: { slug: string } };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getContentPage(params.slug);
   if (page) return { title: { absolute: page.seo.title }, description: page.seo.description, alternates: { canonical: toPath(page.seo.canonicalUrl) } };
-  if (params.slug === 'about') return { title: 'Our Story | FYNE SURFACES', description: 'Discover FYNE SURFACES: our journey from Direct Decor in 2010, our nationwide dealer and distributor network, and our vision for decorative greenery and surface solutions.', alternates: { canonical: '/pages/about' } };
+  if (params.slug === 'about') return { title: 'Our Story | FYNE surfaces', description: 'Discover FYNE surfaces: our journey from Direct Decor in 2010, our nationwide dealer and distributor network, and our vision for decorative greenery and surface solutions.', alternates: { canonical: '/pages/about' } };
   if (CORE[params.slug]) return { title: CORE[params.slug], robots: { index: false, follow: true } };
   return { title: 'Page not found', robots: { index: false } };
 }
@@ -41,29 +41,29 @@ export default async function ContentPageRoute({ params }: Props) {
     : page?.body;
   const answerParagraphs = [
     page?.excerpt || page?.seo.description || (params.slug === 'contact'
-      ? 'Contact FYNE SURFACES for help with product questions, orders or artificial plant projects.'
+      ? 'Contact FYNE surfaces for help with product questions, orders or artificial plant projects.'
       : params.slug === 'shipping-policy'
         ? 'Review the shipping information on this page for the current delivery terms and checkout details.'
-        : 'Read this page for information about FYNE SURFACES and its artificial plant products.'),
+        : 'Read this page for information about FYNE surfaces and its artificial plant products.'),
     params.slug === 'contact'
       ? [c?.address, c?.phone, c?.email].filter(Boolean).join(' · ')
-        ? `Contact FYNE SURFACES at ${[c?.address, c?.phone, c?.email].filter(Boolean).join(' · ')}.`
+        ? `Contact FYNE surfaces at ${[c?.address, c?.phone, c?.email].filter(Boolean).join(' · ')}.`
         : 'Use the contact options shown on this page to reach the team.'
       : params.slug === 'shipping-policy'
         ? 'Shipping charges and applicable options are shown during checkout. Refer to the policy text above for any location-specific terms.'
-        : page?.title ? `For details, read the published ${page.title} information above or contact FYNE SURFACES with a specific question.` : '',
+        : page?.title ? `For details, read the published ${page.title} information above or contact FYNE surfaces with a specific question.` : '',
     params.slug === 'contact'
       ? 'Contact the team for help choosing artificial plants in Mumbai for your home, office or project.'
       : params.slug === 'shipping-policy'
-        ? 'FYNE SURFACES offers artificial plants in Mumbai. Check the shipping policy above for current delivery terms.'
-        : 'Explore FYNE SURFACES for artificial plants in Mumbai, from decorative trees to vertical garden plants.',
+        ? 'FYNE surfaces offers artificial plants in Mumbai. Check the shipping policy above for current delivery terms.'
+        : 'Explore FYNE surfaces for artificial plants in Mumbai, from decorative trees to vertical garden plants.',
   ];
-  const pageTitle = params.slug === 'about' ? page?.title || 'Our Story' : page?.title || CORE[params.slug] || 'FYNE SURFACES';
+  const pageTitle = params.slug === 'about' ? page?.title || 'Our Story' : page?.title || CORE[params.slug] || 'FYNE surfaces';
 
   return (
     <>
     <PageBanner
-      eyebrow={params.slug === 'contact' ? 'We are here to help' : params.slug === 'about' ? 'Our story' : 'FYNE SURFACES'}
+      eyebrow={params.slug === 'contact' ? 'We are here to help' : params.slug === 'about' ? 'Our story' : 'FYNE surfaces'}
       title={pageTitle}
       description={page?.excerpt || page?.seo.description || (params.slug === 'contact' ? 'Speak with our team about products, orders or your artificial greenery project.' : undefined)}
       image={params.slug === 'contact' ? '/images/banners/warm-modern-vertical-garden-entryway.webp' : params.slug === 'about' ? '/images/banners/airy-botanical-foliage-banner.webp' : '/images/banners/serene-botanical-banner-with-trailing-vines.webp'}
@@ -100,7 +100,7 @@ export default async function ContentPageRoute({ params }: Props) {
           <h2 id="contact-map-heading" className="mb-4 text-xl font-semibold text-ink">Find us</h2>
           <div className="overflow-hidden rounded-3xl border border-line bg-canvas">
             <iframe
-              title="Map to FYNE SURFACES at Auris Galleria, Malad West"
+              title="Map to FYNE surfaces at Auris Galleria, Malad West"
               src="https://www.google.com/maps?q=Auris+Galleria,+Link+Road,+Malad+West,+Mumbai&output=embed"
               className="h-[360px] w-full border-0 sm:h-[440px]"
               loading="lazy"

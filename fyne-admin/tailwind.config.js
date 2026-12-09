@@ -4,7 +4,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // FYNE SURFACES brand
+        // FYNE surfaces brand
         primary: {
           DEFAULT: '#2E7D32', // green — buttons, active states, links
           50: '#EDF7EE',

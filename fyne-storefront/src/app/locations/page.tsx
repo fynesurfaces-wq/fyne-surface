@@ -7,7 +7,7 @@ import { FaqSection } from '@/components/seo/FaqSection';
 import { locationIndexFaqs } from '@/lib/page-faqs';
 
 export const metadata: Metadata = {
-  title: 'Artificial Plants by City | FYNE SURFACES',
+  title: 'Artificial Plants by City | FYNE surfaces',
   description: 'Explore city guides for artificial plants and vertical garden products across 50 major Indian cities.',
   alternates: { canonical: '/locations' },
 };

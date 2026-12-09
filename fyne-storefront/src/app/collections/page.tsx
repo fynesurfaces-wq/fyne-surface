@@ -12,8 +12,8 @@ import { PageBanner } from '@/components/layout/PageBanner';
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: { absolute: 'Artificial Plants & Green Walls | FYNE SURFACES' },
-  description: 'Explore artificial trees, indoor plants, hanging greenery, bush packs and green wall products. Compare collections, specifications, prices and availability at FYNE SURFACES.',
+  title: { absolute: 'Artificial Plants & Green Walls | FYNE surfaces' },
+  description: 'Explore artificial trees, indoor plants, hanging greenery, bush packs and green wall products. Compare collections, specifications, prices and availability at FYNE surfaces.',
   alternates: { canonical: '/collections' },
 };
 
@@ -58,7 +58,7 @@ export default async function CollectionsIndex() {
         heading="How to choose artificial plants"
         paragraphs={[
           `Browse ${collections.length ? collections.map((collection) => collection.name).join(', ') : 'our available plant collections'} to compare artificial greenery by style and use. Open a collection to see its listed products, then check each product page for photographs, dimensions, materials, availability and price.`,
-          'For a home, office, green wall or larger project, start with the measurements and conditions of the space. Contact FYNE SURFACES with your city and approximate quantities to confirm current product options, delivery coverage and any project support available.',
+          'For a home, office, green wall or larger project, start with the measurements and conditions of the space. Contact FYNE surfaces with your city and approximate quantities to confirm current product options, delivery coverage and any project support available.',
         ]}
       />
       <FaqSection faqs={collectionIndexFaqs(collections)} id="collections-faqs" />

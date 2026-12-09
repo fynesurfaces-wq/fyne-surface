@@ -67,7 +67,7 @@ async function run() {
         candidate = `${base.slice(0, 150 - extra.length).trimEnd()}${extra}`;
       }
       product.name = candidate;
-      if (product.seo) product.seo.metaTitle = `${candidate} | FYNE SURFACES`.slice(0, 70);
+      if (product.seo) product.seo.metaTitle = `${candidate} | FYNE surfaces`.slice(0, 70);
       await product.save();
       usedNames.add(normalize(candidate));
       changes.push({ sku: product.sku, previousName: original, name: candidate });

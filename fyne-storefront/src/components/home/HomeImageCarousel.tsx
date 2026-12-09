@@ -36,7 +36,7 @@ export function HomeImageCarousel({ images }: { images: CarouselImage[] }) {
   }, [move]);
 
   return (
-    <div aria-label="FYNE SURFACES spaces gallery" aria-roledescription="carousel">
+    <div aria-label="FYNE surfaces spaces gallery" aria-roledescription="carousel">
       <div className="mb-5 flex items-center justify-between">
         <p className="text-sm text-ink-muted">Artificial plants in real homes and offices</p>
         <div className="flex gap-2">

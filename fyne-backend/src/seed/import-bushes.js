@@ -28,9 +28,9 @@ function contentFor(item) {
   const name = namesBySku.get(item.sku);
   const imageAlt = `Artificial bush pack ${item.sku}, ${item.packSize} pieces for vertical gardens and green walls`;
   const shortDescription = `${name} includes ${item.packSize} artificial foliage pieces for vertical gardens, green walls and planters.`;
-  const description = `<p>${name} by FYNE SURFACES includes ${item.packSize} artificial foliage pieces.</p><p>Use this bush pack to build vertical gardens, green walls, planters and landscaping displays.</p>`;
-  const metaTitle = `${name} | FYNE SURFACES`.slice(0, 70);
-  const metaDescription = `Shop ${name} by FYNE SURFACES. Includes ${item.packSize} foliage pieces for vertical gardens, green walls and planters.`.slice(0, 170);
+  const description = `<p>${name} by FYNE surfaces includes ${item.packSize} artificial foliage pieces.</p><p>Use this bush pack to build vertical gardens, green walls, planters and landscaping displays.</p>`;
+  const metaTitle = `${name} | FYNE surfaces`.slice(0, 70);
+  const metaDescription = `Shop ${name} by FYNE surfaces. Includes ${item.packSize} foliage pieces for vertical gardens, green walls and planters.`.slice(0, 170);
 
   return {
     name,

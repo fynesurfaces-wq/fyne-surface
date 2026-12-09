@@ -9,7 +9,7 @@ module.exports = {
     },
     extend: {
       colors: {
-        // FYNE SURFACES brand
+        // FYNE surfaces brand
         primary: {
           DEFAULT: '#3F863F',
           50: '#F2F8F1',

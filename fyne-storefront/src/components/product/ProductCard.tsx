@@ -60,7 +60,7 @@ export function ProductCard({ product: p, priority, headingLevel = 'h3', current
           <motion.div className="absolute inset-0" variants={{ rest: { scale: 1 }, hover: { scale: 1.06 } }} transition={{ duration: 1.8, ease: EASE }}>
             <PlantImage
               src={img1?.url}
-              alt={img1?.alt || (productLabel ? `${productLabel} artificial plant by FYNE SURFACES` : `Product image, SKU ${p.sku}`)}
+              alt={img1?.alt || (productLabel ? `${productLabel} artificial plant by FYNE surfaces` : `Product image, SKU ${p.sku}`)}
               seed={p.slug}
               fit="contain"
               priority={priority}

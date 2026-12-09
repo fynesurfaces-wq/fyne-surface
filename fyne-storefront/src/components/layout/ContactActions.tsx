@@ -19,14 +19,14 @@ export function ContactActions({ phone, whatsapp }: { phone?: string; whatsapp?:
   if (!callNumber && !whatsappNumber) return null;
 
   return (
-    <nav aria-label="Contact FYNE SURFACES" className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex justify-end px-4 sm:bottom-6 sm:px-6">
+    <nav aria-label="Contact FYNE surfaces" className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex justify-end px-4 sm:bottom-6 sm:px-6">
       <div className="pointer-events-auto flex max-w-full flex-col items-end gap-3">
         {whatsappNumber && (
           <motion.a
             href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hi, I would like to know more about your artificial plants.')}`}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Chat with FYNE SURFACES on WhatsApp"
+            aria-label="Chat with FYNE surfaces on WhatsApp"
             title="WhatsApp"
             initial={{ opacity: 0, x: 20, scale: 0.85 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
@@ -41,7 +41,7 @@ export function ContactActions({ phone, whatsapp }: { phone?: string; whatsapp?:
         {callNumber && (
           <motion.a
             href={`tel:+${callNumber}`}
-            aria-label="Call FYNE SURFACES"
+            aria-label="Call FYNE surfaces"
             title="Call"
             initial={{ opacity: 0, x: 20, scale: 0.85 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}

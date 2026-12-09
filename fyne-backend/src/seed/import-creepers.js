@@ -19,8 +19,8 @@ const namesBySku = new Map(CATALOG.map((item) => [item.sku, 'Artificial hanging 
 function contentFor(item) {
   const name = namesBySku.get(item.sku);
   const imageAlt = `Artificial hanging creeper ${item.sku}, ${item.heightFt} ft long, pack of ${item.packSize}`;
-  const shortDescription = `${name} by FYNE SURFACES is ${item.heightFt} ft (${item.heightCm} cm) long and supplied in a pack of ${item.packSize}.`;
-  const description = `<p>${name} is an artificial hanging creeper by FYNE SURFACES.</p><p>Catalog dimensions: ${item.heightFt} ft (${item.heightCm} cm). Pack size: ${item.packSize} ${item.packSize === 1 ? 'piece' : 'pieces'}.</p><p>Suitable for adding cascading greenery to indoor décor, planters and vertical garden displays.</p>`;
+  const shortDescription = `${name} by FYNE surfaces is ${item.heightFt} ft (${item.heightCm} cm) long and supplied in a pack of ${item.packSize}.`;
+  const description = `<p>${name} is an artificial hanging creeper by FYNE surfaces.</p><p>Catalog dimensions: ${item.heightFt} ft (${item.heightCm} cm). Pack size: ${item.packSize} ${item.packSize === 1 ? 'piece' : 'pieces'}.</p><p>Suitable for adding cascading greenery to indoor décor, planters and vertical garden displays.</p>`;
   return {
     name,
     imageAlt,
@@ -29,7 +29,7 @@ function contentFor(item) {
     tags: ['artificial hanging creeper', 'hanging artificial plant', 'artificial vine', 'vertical garden'],
     seo: {
       metaTitle: `${name} | Artificial Hanging Plant | FYNE`.slice(0, 70),
-      metaDescription: `Shop ${name} by FYNE SURFACES. ${item.heightFt} ft (${item.heightCm} cm) long, pack of ${item.packSize}. See product details and price.`.slice(0, 170),
+      metaDescription: `Shop ${name} by FYNE surfaces. ${item.heightFt} ft (${item.heightCm} cm) long, pack of ${item.packSize}. See product details and price.`.slice(0, 170),
       keywords: ['artificial hanging creeper', 'artificial hanging plant', 'artificial vine', 'vertical garden', item.sku.toLowerCase()],
     },
     faqs: [

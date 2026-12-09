@@ -1,6 +1,6 @@
-# FYNE SURFACES — Admin Panel (Next.js 14)
+# FYNE surfaces — Admin Panel (Next.js 14)
 
-Shopify-style admin for the FYNE SURFACES / Premium Vertical Garden store. It is built on the `fyne-backend` Express API.
+Shopify-style admin for the FYNE surfaces / Premium Vertical Garden store. It is built on the `fyne-backend` Express API.
 
 **Stack:** Next.js 14 (App Router) · TypeScript · Tailwind CSS · Axios · TanStack Query v5 · React Hook Form + Zod · Recharts · Zustand · lucide-react · sonner
 

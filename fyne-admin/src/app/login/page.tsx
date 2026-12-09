@@ -105,7 +105,7 @@ function LoginForm() {
         </div>
 
         <p className="mt-6 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-          <Leaf className="h-3.5 w-3.5 text-primary" /> FYNE SURFACES · Premium Vertical Garden
+          <Leaf className="h-3.5 w-3.5 text-primary" /> FYNE surfaces · Premium Vertical Garden
         </p>
       </div>
     </div>

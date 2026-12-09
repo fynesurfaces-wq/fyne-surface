@@ -1,6 +1,6 @@
-# FYNE SURFACES — Storefront (Next.js 14)
+# FYNE surfaces — Storefront (Next.js 14)
 
-Customer-facing store for FYNE SURFACES / Premium Vertical Garden. It runs on the `fyne-backend` API.
+Customer-facing store for FYNE surfaces / Premium Vertical Garden. It runs on the `fyne-backend` API.
 
 **Stack:** Next.js 14 App Router · TypeScript · Tailwind CSS · Zustand (cart) · Framer Motion · Axios · React Hook Form + Zod · native Metadata API
 

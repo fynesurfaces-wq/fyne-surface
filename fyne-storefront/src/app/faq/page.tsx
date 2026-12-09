@@ -4,8 +4,8 @@ import { FaqSection } from '@/components/seo/FaqSection';
 import { homeFaqs } from '@/lib/page-faqs';
 
 export const metadata: Metadata = {
-  title: 'Frequently Asked Questions | FYNE SURFACES',
-  description: 'Answers about artificial plants, product details, ordering and support from FYNE SURFACES.',
+  title: 'Frequently Asked Questions | FYNE surfaces',
+  description: 'Answers about artificial plants, product details, ordering and support from FYNE surfaces.',
   alternates: { canonical: '/faq' },
 };
 

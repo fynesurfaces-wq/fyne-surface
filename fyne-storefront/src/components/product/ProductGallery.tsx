@@ -15,9 +15,9 @@ const EASE = [0.22, 1, 0.36, 1] as const;
  */
 export function ProductGallery({ images, name, slug }: { images: StoreImage[]; name: string; slug: string }) {
   const [index, setIndex] = useState(0);
-  const list = images.length ? images : [{ url: '', alt: `${name} — artificial plant by FYNE SURFACES` }];
+  const list = images.length ? images : [{ url: '', alt: `${name} — artificial plant by FYNE surfaces` }];
   const current = list[index];
-  const altFor = (img: StoreImage, i: number) => img.alt || `${name} artificial plant${i ? ` — view ${i + 1}` : ''} | FYNE SURFACES`;
+  const altFor = (img: StoreImage, i: number) => img.alt || `${name} artificial plant${i ? ` — view ${i + 1}` : ''} | FYNE surfaces`;
 
   const onKey = (e: React.KeyboardEvent) => {
     if (list.length < 2) return;

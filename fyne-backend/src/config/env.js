@@ -88,7 +88,7 @@ module.exports = Object.freeze({
   lowStockThreshold: Number(process.env.LOW_STOCK_THRESHOLD) || 5,
   mockShippingFee,
   brand: {
-    name: 'FYNE SURFACES',
+    name: 'FYNE surfaces',
     tagline: 'Premium Vertical Garden',
   },
   seed: {

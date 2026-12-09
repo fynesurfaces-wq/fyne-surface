@@ -18,7 +18,7 @@ export const revalidate = 0; // Product and collection imagery updates should ap
 
 export const metadata: Metadata = {
   title: { absolute: 'Artificial Plants & Green Walls in India | FYNE surfaces' },
-  description: 'Shop artificial plants, decorative trees, green wall panels and vertical garden products in India. Compare styles, specifications, prices and availability at FYNE SURFACES.',
+  description: 'Shop artificial plants, decorative trees, green wall panels and vertical garden products in India. Compare styles, specifications, prices and availability at FYNE surfaces.',
   alternates: { canonical: '/' },
 };
 
@@ -153,7 +153,7 @@ export default async function HomePage() {
         paragraphs={[
           'Shop lifelike artificial plants for home decoration, offices, hotels, retail spaces and events. Browse decorative trees, indoor plants, hanging creepers, bush packs and green wall panels, then compare each product’s photos, listed size, materials, price and availability.',
           'Choosing greenery for a small room, balcony, office or feature wall? Start with the space available and the look you want, then check product dimensions and listed indoor or outdoor suitability before ordering. Artificial plants need no watering or sunlight; follow the product listing for material-specific care.',
-          'For a vertical garden, green wall or bulk order, share your city, approximate measurements and preferred products with the FYNE SURFACES team. We can discuss catalogue options and confirm current quantities, delivery coverage, pricing and any project support available.',
+          'For a vertical garden, green wall or bulk order, share your city, approximate measurements and preferred products with the FYNE surfaces team. We can discuss catalogue options and confirm current quantities, delivery coverage, pricing and any project support available.',
         ]}
       />
 

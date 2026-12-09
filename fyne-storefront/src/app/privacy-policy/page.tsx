@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/support/LegalPage';
 import { policyFaqs } from '@/lib/page-faqs';
 
-export const metadata: Metadata = { title: 'Privacy Policy', description: 'Learn how FYNE SURFACES uses account, order and contact information when you browse or shop artificial plants and green wall products.', alternates: { canonical: '/privacy-policy' } };
+export const metadata: Metadata = { title: 'Privacy Policy', description: 'Learn how FYNE surfaces uses account, order and contact information when you browse or shop artificial plants and green wall products.', alternates: { canonical: '/privacy-policy' } };
 
 export default function PrivacyPolicyPage() {
   return <LegalPage eyebrow="Your privacy" title="Privacy Policy" description="How we use the information you share when you browse, contact us or place an order." image="/images/banners/minimal-botanical-interior-with-sunlit-shadows.webp" faqs={policyFaqs('privacy')} sections={[

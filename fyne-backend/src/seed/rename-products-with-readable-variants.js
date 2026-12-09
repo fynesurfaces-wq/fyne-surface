@@ -54,7 +54,7 @@ async function run() {
     if (collision) throw new Error(`Replacement name already exists: ${nextName}`);
     const previousName = product.name;
     product.name = nextName;
-    if (product.seo) product.seo.metaTitle = `${nextName} | FYNE SURFACES`.slice(0, 70);
+    if (product.seo) product.seo.metaTitle = `${nextName} | FYNE surfaces`.slice(0, 70);
     await product.save();
     changes.push({ previousName, name: nextName });
   }

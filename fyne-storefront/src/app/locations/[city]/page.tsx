@@ -32,12 +32,12 @@ export default async function LocationPage({ params }: Props) {
   if (!place) notFound();
   const [products, settings, collections] = await Promise.all([getProducts({ limit: 8, sort: '-createdAt' }), getSettings(), getCollections()]);
   const title = `Artificial Plants & Green Walls in ${place.city}`;
-  const summary = `Browse the FYNE SURFACES catalogue of artificial plants, decorative green wall panels and greenery in ${place.city}, ${place.state}. Compare product photographs, listed dimensions, materials, prices and current stock online. Add available products to your cart, enter your delivery address and review the server-calculated total before placing a Cash on Delivery order.`;
+  const summary = `Browse the FYNE surfaces catalogue of artificial plants, decorative green wall panels and greenery in ${place.city}, ${place.state}. Compare product photographs, listed dimensions, materials, prices and current stock online. Add available products to your cart, enter your delivery address and review the server-calculated total before placing a Cash on Delivery order.`;
   const faqs: Faq[] = locationFaqs(place.city, place.state);
   const nearbyCities = METRO_CITIES.filter((candidate) => candidate.state === place.state && candidate.slug !== place.slug).slice(0, 5);
   const localBusiness = {
     '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${SITE_URL}/locations/${place.slug}#business`,
-    name: settings?.storeName || 'FYNE SURFACES', url: `${SITE_URL}/locations/${place.slug}`,
+    name: settings?.storeName || 'FYNE surfaces', url: `${SITE_URL}/locations/${place.slug}`,
     description: `Online catalogue of artificial plants, decorative green wall products and vertical garden greenery serving shoppers in ${place.city}, ${place.state}.`,
     areaServed: { '@type': 'City', name: place.city, containedInPlace: { '@type': 'AdministrativeArea', name: place.state } },
     email: settings?.contact?.email, telephone: settings?.contact?.phone, image: settings?.logo?.url,

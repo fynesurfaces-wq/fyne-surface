@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Seed the catalog from the FYNE SURFACES price lists.
+ * Seed the catalog from the FYNE surfaces price lists.
  *
  *   npm run seed            → idempotent upsert (safe to run repeatedly)
  *   npm run seed:destroy    → wipe catalog/orders/customers (keeps staff users)
@@ -21,21 +21,21 @@ const COLLECTIONS = [
     slug: '1-2mtr-and-above',
     sortOrder: 1,
     description: '<p>Statement artificial trees and tall plants 1.2 metres and above — designed for lobbies, atriums, hotels and large living spaces.</p>',
-    seo: { metaTitle: 'Tall Artificial Trees 1.2m & Above | FYNE SURFACES', metaDescription: 'Premium tall artificial trees and plants above 1.2 metres — realistic foliage, wooden & plastic trunks. Shop FYNE SURFACES.', keywords: ['tall artificial trees', 'artificial palm tree', 'large artificial plants india'] },
+    seo: { metaTitle: 'Tall Artificial Trees 1.2m & Above | FYNE surfaces', metaDescription: 'Premium tall artificial trees and plants above 1.2 metres — realistic foliage, wooden & plastic trunks. Shop FYNE surfaces.', keywords: ['tall artificial trees', 'artificial palm tree', 'large artificial plants india'] },
   },
   {
     name: '1.2mtr & Below',
     slug: '1-2mtr-and-below',
     sortOrder: 2,
     description: '<p>Compact artificial plants and flowering arrangements under 1.2 metres — ideal for tabletops, reception desks, corners and balconies.</p>',
-    seo: { metaTitle: 'Artificial Plants Under 1.2m | FYNE SURFACES', metaDescription: 'Lifelike compact artificial plants and orchids under 1.2 metres for homes and offices. Maintenance-free greenery by FYNE SURFACES.', keywords: ['small artificial plants', 'artificial orchid', 'indoor artificial plants'] },
+    seo: { metaTitle: 'Artificial Plants Under 1.2m | FYNE surfaces', metaDescription: 'Lifelike compact artificial plants and orchids under 1.2 metres for homes and offices. Maintenance-free greenery by FYNE surfaces.', keywords: ['small artificial plants', 'artificial orchid', 'indoor artificial plants'] },
   },
   {
     name: 'Bushes',
     slug: 'bushes',
     sortOrder: 3,
     description: '<p>Artificial bush packs for building vertical gardens, green walls, planters and landscaping borders.</p>',
-    seo: { metaTitle: 'Artificial Bushes for Vertical Gardens | FYNE SURFACES', metaDescription: 'Artificial bush packs (6 pcs) for vertical gardens, green walls and planters. Premium vertical-garden greenery from FYNE SURFACES.', keywords: ['artificial bushes', 'vertical garden plants', 'green wall bushes'] },
+    seo: { metaTitle: 'Artificial Bushes for Vertical Gardens | FYNE surfaces', metaDescription: 'Artificial bush packs (6 pcs) for vertical gardens, green walls and planters. Premium vertical-garden greenery from FYNE surfaces.', keywords: ['artificial bushes', 'vertical garden plants', 'green wall bushes'] },
   },
 ];
 
@@ -88,10 +88,10 @@ function enrich(p, collectionName) {
     ...p,
     name: productName,
     shortDescription: short,
-    description: `<p>${short}</p><p>Part of the ${collectionName} collection by FYNE SURFACES. Maintenance-free, no watering, sunlight or pruning required — stays green all year.</p>`,
+    description: `<p>${short}</p><p>Part of the ${collectionName} collection by FYNE surfaces. Maintenance-free, no watering, sunlight or pruning required — stays green all year.</p>`,
     seo: {
       metaTitle: `${productName} | Artificial ${s.packSize ? 'Bushes' : 'Plants'} | FYNE`.slice(0, 70),
-      metaDescription: `${short} Buy online from FYNE SURFACES.`.slice(0, 170),
+      metaDescription: `${short} Buy online from FYNE surfaces.`.slice(0, 170),
       keywords: [p.name.toLowerCase(), `artificial ${p.name.toLowerCase()}`, p.sku.toLowerCase()],
     },
     faqs: [

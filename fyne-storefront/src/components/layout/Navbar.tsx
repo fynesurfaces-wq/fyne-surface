@@ -116,7 +116,7 @@ export function Navbar({ collections }: { collections: CollectionSummary[] }) {
             <Menu className="h-6 w-6" />
           </button>
 
-          <Link href="/" className="shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label="FYNE SURFACES — Home">
+          <Link href="/" className="shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label="FYNE surfaces — Home">
             <Logo inverted={transparent} />
           </Link>
 

@@ -48,7 +48,7 @@ export function CustomerAuthForm({ mode }: { mode: 'login' | 'register' }) {
       {notice && <p role="status" className="rounded-xl bg-primary-50 p-3 text-sm text-primary-900">{notice}</p>}
       <Button type="submit" disabled={busy} className="w-full">{busy ? 'Please wait…' : mode === 'register' ? 'Create account' : 'Sign in'}</Button>
       {mode === 'login' && <p className="text-center text-sm"><Link href="/forgot-password" className="font-medium text-primary hover:underline">Forgot your password?</Link></p>}
-      <p className="text-center text-sm text-ink-muted">{mode === 'register' ? 'Already have an account?' : 'New to FYNE SURFACES?'}{' '}
+      <p className="text-center text-sm text-ink-muted">{mode === 'register' ? 'Already have an account?' : 'New to FYNE surfaces?'}{' '}
         <Link className="font-semibold text-primary hover:underline" href={`/${mode === 'register' ? 'login' : 'register'}?redirect=${encodeURIComponent(redirect)}`}>{mode === 'register' ? 'Sign in' : 'Create an account'}</Link>
       </p>
     </form>

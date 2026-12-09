@@ -54,7 +54,7 @@ export default function DashboardPage() {
     <>
       <PageHeader
         title={`${greeting}, ${user?.name.split(' ')[0] ?? ''}`}
-        description="Here's what's happening with FYNE SURFACES."
+        description="Here's what's happening with FYNE surfaces."
         actions={
           <div className="inline-flex rounded-lg border border-border bg-white p-0.5 shadow-sm" role="group" aria-label="Date range">
             {RANGES.map((r) => (

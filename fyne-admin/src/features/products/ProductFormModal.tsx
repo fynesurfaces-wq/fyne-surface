@@ -381,7 +381,7 @@ function SeoTab({ form, product, storefrontUrl }: { form: FormApi; product?: Pro
     const slug = product?.slug || slugify(name || 'new-product');
     const base = (storefrontUrl || 'https://www.fynesurfaces.com').replace(/^https?:\/\//, '');
     return {
-      title: (title || `${name || 'Product name'} | FYNE SURFACES`).slice(0, 70),
+      title: (title || `${name || 'Product name'} | FYNE surfaces`).slice(0, 70),
       url: `${base} › products › ${slug}`,
       description: (desc || shortDesc || 'Add a meta description to control how this product appears in search results.').slice(0, 170),
     };
@@ -399,7 +399,7 @@ function SeoTab({ form, product, storefrontUrl }: { form: FormApi; product?: Pro
         <p className="mt-1 line-clamp-2 text-sm text-[#4d5156]">{preview.description}</p>
       </div>
 
-      <Field label="Meta title" htmlFor="metaTitle" error={errors.seo?.metaTitle?.message} counter={{ value: title.length, max: 70 }} hint="Defaults to “Product name | FYNE SURFACES”">
+      <Field label="Meta title" htmlFor="metaTitle" error={errors.seo?.metaTitle?.message} counter={{ value: title.length, max: 70 }} hint="Defaults to “Product name | FYNE surfaces”">
         <Input id="metaTitle" placeholder={`${name || 'Rhododendron'} | Artificial Plants | FYNE`} invalid={!!errors.seo?.metaTitle} {...register('seo.metaTitle')} />
       </Field>
       <Field label="Meta description" htmlFor="metaDescription" error={errors.seo?.metaDescription?.message} counter={{ value: desc.length, max: 170 }} hint="Aim for 120–160 characters. Falls back to the short description.">

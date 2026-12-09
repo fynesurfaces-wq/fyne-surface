@@ -10,7 +10,7 @@ function escapeHtml(value = '') {
 }
 
 function shell({ preheader, title, body }) {
-  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#f5f7f4;font-family:Arial,Helvetica,sans-serif;color:#1d2920"><span style="display:none!important;visibility:hidden;opacity:0;height:0;width:0">${escapeHtml(preheader)}</span><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f5f7f4;padding:32px 12px"><tr><td align="center"><table role="presentation" width="600" cellspacing="0" cellpadding="0" style="max-width:600px;width:100%;background:#fff;border-radius:18px;overflow:hidden"><tr><td style="background:#2E7D32;padding:25px 36px;color:#fff"><div style="font-size:20px;font-weight:700;letter-spacing:1.8px">FYNE <span style="color:#F57C00">SURFACES</span></div><div style="font-size:11px;letter-spacing:2px;margin-top:5px;color:#e6f0e5">PREMIUM VERTICAL GARDEN</div></td></tr><tr><td style="padding:36px"><h1 style="margin:0 0 18px;font-size:26px;line-height:1.25;color:#173d1b">${title}</h1>${body}<p style="margin:30px 0 0;color:#68736a;font-size:14px;line-height:1.7">Warm regards,<br><strong style="color:#2E7D32">FYNE SURFACES</strong></p></td></tr><tr><td style="padding:18px 36px;background:#f8faf7;border-top:1px solid #e7ece6;color:#79827a;font-size:12px;line-height:1.6">Thoughtful greenery for homes, offices and everyday spaces.<br><a href="${env.siteUrl}" style="color:#2E7D32">${escapeHtml(env.siteUrl)}</a></td></tr></table></td></tr></table></body></html>`;
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#f5f7f4;font-family:Arial,Helvetica,sans-serif;color:#1d2920"><span style="display:none!important;visibility:hidden;opacity:0;height:0;width:0">${escapeHtml(preheader)}</span><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f5f7f4;padding:32px 12px"><tr><td align="center"><table role="presentation" width="600" cellspacing="0" cellpadding="0" style="max-width:600px;width:100%;background:#fff;border-radius:18px;overflow:hidden"><tr><td style="background:#2E7D32;padding:25px 36px;color:#fff"><div style="font-size:20px;font-weight:700;letter-spacing:1.8px">FYNE <span style="color:#F57C00">SURFACES</span></div><div style="font-size:11px;letter-spacing:2px;margin-top:5px;color:#e6f0e5">PREMIUM VERTICAL GARDEN</div></td></tr><tr><td style="padding:36px"><h1 style="margin:0 0 18px;font-size:26px;line-height:1.25;color:#173d1b">${title}</h1>${body}<p style="margin:30px 0 0;color:#68736a;font-size:14px;line-height:1.7">Warm regards,<br><strong style="color:#2E7D32">FYNE surfaces</strong></p></td></tr><tr><td style="padding:18px 36px;background:#f8faf7;border-top:1px solid #e7ece6;color:#79827a;font-size:12px;line-height:1.6">Thoughtful greenery for homes, offices and everyday spaces.<br><a href="${env.siteUrl}" style="color:#2E7D32">${escapeHtml(env.siteUrl)}</a></td></tr></table></td></tr></table></body></html>`;
 }
 
 function button(label, href) {
@@ -54,10 +54,10 @@ function sendWelcome(customer) {
   const name = escapeHtml(customer.name || 'there');
   return send({
     to: customer.email,
-    subject: 'Welcome to FYNE SURFACES',
+    subject: 'Welcome to FYNE surfaces',
     kind: 'welcome',
     html: shell({
-      preheader: 'Welcome to FYNE SURFACES — thoughtful greenery for your space.',
+      preheader: 'Welcome to FYNE surfaces — thoughtful greenery for your space.',
       title: `Welcome, ${name}.`,
       body: `<p style="font-size:16px;line-height:1.75;color:#526057">We’re glad you found us. Explore lifelike greenery designed to bring lasting warmth and texture to your space.</p>${button('Explore collections', `${env.siteUrl}/collections`)}`,
     }),
@@ -68,10 +68,10 @@ function sendCustomerVerification(customer, verificationUrl) {
   const name = escapeHtml(customer.name || 'there');
   return send({
     to: customer.email,
-    subject: 'Verify your FYNE SURFACES account',
+    subject: 'Verify your FYNE surfaces account',
     kind: 'customer_email_verification',
     html: shell({
-      preheader: 'Verify your email to finish creating your FYNE SURFACES account.',
+      preheader: 'Verify your email to finish creating your FYNE surfaces account.',
       title: `One quick step, ${name}.`,
       body: `<p style="font-size:15px;line-height:1.7;color:#526057">Confirm this email address to activate your account and continue to checkout.</p>${button('Verify email address', verificationUrl)}<p style="font-size:13px;color:#68736a">This link expires in 24 hours. If you did not create an account, you can ignore this message.</p>`,
     }),
@@ -82,12 +82,12 @@ function sendCustomerPasswordReset(customer, resetUrl) {
   const name = escapeHtml(customer.name || 'there');
   return send({
     to: customer.email,
-    subject: 'Reset your FYNE SURFACES password',
+    subject: 'Reset your FYNE surfaces password',
     kind: 'customer_password_reset',
     html: shell({
       preheader: 'Use this secure link to reset your account password.',
       title: `Password reset, ${name}.`,
-      body: `<p style="font-size:15px;line-height:1.7;color:#526057">We received a request to reset your FYNE SURFACES password. Use the button below to choose a new password.</p>${button('Reset password', resetUrl)}<p style="font-size:13px;color:#68736a">This link expires in one hour. If you did not request a reset, you can ignore this email.</p>`,
+      body: `<p style="font-size:15px;line-height:1.7;color:#526057">We received a request to reset your FYNE surfaces password. Use the button below to choose a new password.</p>${button('Reset password', resetUrl)}<p style="font-size:13px;color:#68736a">This link expires in one hour. If you did not request a reset, you can ignore this email.</p>`,
     }),
   });
 }
@@ -136,7 +136,7 @@ function sendContactNotification(message) {
     to: env.email.contactTo,
     subject: `Website enquiry${message.subject ? `: ${String(message.subject).replace(/[\r\n]+/g, ' ').slice(0, 120)}` : ''}`,
     kind: 'contact_message_notification',
-    html: shell({ preheader: 'A new message was submitted through the FYNE SURFACES website.', title: 'New website enquiry', body: `<p><strong>From:</strong> ${escapeHtml(message.name)}</p><p>${details}</p><p><strong>Subject:</strong> ${escapeHtml(message.subject || 'General enquiry')}</p><p style="white-space:pre-wrap;line-height:1.7;color:#526057">${escapeHtml(message.message)}</p>` }),
+    html: shell({ preheader: 'A new message was submitted through the FYNE surfaces website.', title: 'New website enquiry', body: `<p><strong>From:</strong> ${escapeHtml(message.name)}</p><p>${details}</p><p><strong>Subject:</strong> ${escapeHtml(message.subject || 'General enquiry')}</p><p style="white-space:pre-wrap;line-height:1.7;color:#526057">${escapeHtml(message.message)}</p>` }),
   });
 }
 
@@ -154,7 +154,7 @@ function sendOrderShipped(order) {
     html: shell({
       preheader: `Order #${order.orderNumber} has shipped.`,
       title: 'Your order is on its way.',
-      body: `<p style="font-size:15px;line-height:1.7;color:#526057">Good news — order <strong>#${escapeHtml(order.orderNumber)}</strong> has shipped. We hope it brings a little more green to your space.</p>${trackingBlock}${button('Visit FYNE SURFACES', env.siteUrl)}`,
+      body: `<p style="font-size:15px;line-height:1.7;color:#526057">Good news — order <strong>#${escapeHtml(order.orderNumber)}</strong> has shipped. We hope it brings a little more green to your space.</p>${trackingBlock}${button('Visit FYNE surfaces', env.siteUrl)}`,
     }),
   });
 }
@@ -171,7 +171,7 @@ function sendOrderStatusUpdate(order, previousStatus) {
     html: shell({
       preheader: `Your order #${order.orderNumber} status is now ${status}.`,
       title: `Order ${status.toLowerCase()}.`,
-      body: `<p style="font-size:15px;line-height:1.7;color:#526057">The status of order <strong>#${escapeHtml(order.orderNumber)}</strong> changed from ${previous || 'new'} to <strong>${status}</strong>.</p>${trackingLine}${button('Visit FYNE SURFACES', env.siteUrl)}`,
+      body: `<p style="font-size:15px;line-height:1.7;color:#526057">The status of order <strong>#${escapeHtml(order.orderNumber)}</strong> changed from ${previous || 'new'} to <strong>${status}</strong>.</p>${trackingLine}${button('Visit FYNE surfaces', env.siteUrl)}`,
     }),
   });
 }

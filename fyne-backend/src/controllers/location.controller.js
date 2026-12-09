@@ -10,7 +10,7 @@ const dataFor = (location) => ({
   ...location,
   title: `Premium Artificial Plants in ${location.city}`,
   description: `Explore artificial plants, decorative greenery and vertical garden products in ${location.city}, ${location.state}. Compare product details and check delivery availability for your address at checkout.`,
-  quickSummary: `FYNE SURFACES offers an online catalogue of artificial plants and vertical garden products for customers in ${location.city}. Product specifications, prices and delivery availability are shown on the relevant product and checkout pages.`,
+  quickSummary: `FYNE surfaces offers an online catalogue of artificial plants and vertical garden products for customers in ${location.city}. Product specifications, prices and delivery availability are shown on the relevant product and checkout pages.`,
   url: `${env.siteUrl}/locations/${location.slug}`,
 });
 
@@ -24,8 +24,8 @@ exports.get = asyncHandler(async (req, res) => {
   const settings = await Setting.getStore();
   const page = dataFor(location);
   const faqs = [
-    { question: `Where can I find artificial plants in ${location.city}?`, answer: `Browse FYNE SURFACES online to compare artificial plants, trees and vertical garden products. Check the current delivery availability for your address during checkout.` },
-    { question: `Can I check product sizes before ordering in ${location.city}?`, answer: 'Yes. Product pages show the specifications and images provided for each item. Contact the FYNE SURFACES team if you need help choosing products for a project.' },
+    { question: `Where can I find artificial plants in ${location.city}?`, answer: `Browse FYNE surfaces online to compare artificial plants, trees and vertical garden products. Check the current delivery availability for your address during checkout.` },
+    { question: `Can I check product sizes before ordering in ${location.city}?`, answer: 'Yes. Product pages show the specifications and images provided for each item. Contact the FYNE surfaces team if you need help choosing products for a project.' },
   ];
   const jsonLd = {
     '@context': 'https://schema.org',

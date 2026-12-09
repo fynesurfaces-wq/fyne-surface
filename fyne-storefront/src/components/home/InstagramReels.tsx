@@ -22,7 +22,7 @@ export function InstagramReels({ reels = [] }: { reels?: InstagramReel[] }) {
           <div>
             <p className="text-eyebrow uppercase text-accent-700">Follow our work</p>
             <h2 id="instagram-reels-heading" className="mt-3 font-serif text-display-md text-ink">Green inspiration, in motion.</h2>
-            <p className="mt-3 max-w-xl text-sm leading-6 text-ink-muted">See FYNE SURFACES greenery, spaces and project inspiration in our latest Instagram reels.</p>
+            <p className="mt-3 max-w-xl text-sm leading-6 text-ink-muted">See FYNE surfaces greenery, spaces and project inspiration in our latest Instagram reels.</p>
           </div>
           <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white px-5 py-3 text-sm font-semibold text-primary-900 shadow-sm transition hover:border-primary/40 hover:bg-primary-50">
             <SocialIcon name="instagram" className="h-4 w-4" /> @fynesurfaces <ArrowUpRight className="h-4 w-4" />
@@ -35,7 +35,7 @@ export function InstagramReels({ reels = [] }: { reels?: InstagramReel[] }) {
               <article key={`${reel.url}-${index}`} className="w-[min(78vw,300px)] shrink-0 snap-start overflow-hidden rounded-3xl border border-primary-100 bg-white shadow-soft sm:w-auto">
                 <iframe
                   src={reel.src}
-                  title={reel.caption || `FYNE SURFACES Instagram reel ${index + 1}`}
+                  title={reel.caption || `FYNE surfaces Instagram reel ${index + 1}`}
                   loading="lazy"
                   allow="encrypted-media; picture-in-picture; web-share"
                   referrerPolicy="strict-origin-when-cross-origin"

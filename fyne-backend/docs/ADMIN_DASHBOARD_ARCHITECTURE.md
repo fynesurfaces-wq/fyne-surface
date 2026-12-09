@@ -1,4 +1,4 @@
-# FYNE SURFACES — Admin Dashboard Architecture (Shopify-style)
+# FYNE surfaces — Admin Dashboard Architecture (Shopify-style)
 
 This document specifies the admin UI to be built on top of this backend. It covers the layout, every sidebar section and the APIs it uses, the auth flow, RBAC in the UI, data tables, modals, and theming.
 

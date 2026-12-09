@@ -61,11 +61,11 @@ function contentFor(item) {
   const name = escapeHtml(label);
   const sku = escapeHtml(item.sku);
   const factText = escapeHtml(facts.join('; '));
-  const imageAlt = `${item.name} artificial plant by FYNE SURFACES, ${item.sku}`;
+  const imageAlt = `${item.name} artificial plant by FYNE surfaces, ${item.sku}`;
   const shortDescription = `${label}, an artificial plant listed at ${item.height} ft high. ${facts.slice(1).join('; ')}.`.slice(0, 500);
-  const description = `<p>${name} (${sku}) is an artificial plant from FYNE SURFACES.</p><p>Catalog specifications: ${factText}.</p><p>Height is listed without the pot.</p>`;
+  const description = `<p>${name} (${sku}) is an artificial plant from FYNE surfaces.</p><p>Catalog specifications: ${factText}.</p><p>Height is listed without the pot.</p>`;
   const metaTitle = `${productName || item.sku} | Artificial Plant | FYNE`.slice(0, 70);
-  const metaDescription = `${label} by FYNE SURFACES. ${facts.join('. ')}. View dimensions and product details.`.slice(0, 170);
+  const metaDescription = `${label} by FYNE surfaces. ${facts.join('. ')}. View dimensions and product details.`.slice(0, 170);
   const terms = [label.toLowerCase(), `artificial ${label.toLowerCase()}`, item.sku.toLowerCase(), 'artificial plants india'];
 
   return {

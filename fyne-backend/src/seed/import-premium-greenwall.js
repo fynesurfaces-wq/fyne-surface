@@ -16,7 +16,7 @@ const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 }[char]));
 
-const collectionDescription = '<p>Explore the FYNE SURFACES Premium Greenwall collection: artificial wall panels and tiles for indoor and outdoor spaces. Catalog items are listed as 20 x 20 inches and cover approximately 2.7 sq ft per piece or tile. Check each product listing for its price, application and any variant details.</p>';
+const collectionDescription = '<p>Explore the FYNE surfaces Premium Greenwall collection: artificial wall panels and tiles for indoor and outdoor spaces. Catalog items are listed as 20 x 20 inches and cover approximately 2.7 sq ft per piece or tile. Check each product listing for its price, application and any variant details.</p>';
 
 function contentFor(item) {
   const productLabel = 'Artificial wall panel';
@@ -26,8 +26,8 @@ function contentFor(item) {
   const safeSize = escapeHtml(item.size);
   const safeCoverage = escapeHtml(item.coverage);
   const shortDescription = `${productLabel} (${item.catalogCode}) is a ${item.application.toLowerCase()} artificial wall panel. Size ${item.size}; coverage ${item.coverage}.`;
-  const description = `<p>${safeName} is listed in the FYNE SURFACES Premium Greenwall collection.</p><p>Catalog code: ${safeCode}. Size: ${safeSize}. Coverage: ${safeCoverage}. Application: ${safeApplication}.</p>`;
-  const imageAlt = `${productLabel}, artificial wall panel ${item.size}, FYNE SURFACES`;
+  const description = `<p>${safeName} is listed in the FYNE surfaces Premium Greenwall collection.</p><p>Catalog code: ${safeCode}. Size: ${safeSize}. Coverage: ${safeCoverage}. Application: ${safeApplication}.</p>`;
+  const imageAlt = `${productLabel}, artificial wall panel ${item.size}, FYNE surfaces`;
 
   return {
     shortDescription,
@@ -35,8 +35,8 @@ function contentFor(item) {
     imageAlt,
     tags: ['artificial plants', 'premium greenwall', 'vertical garden', 'wall plants'],
     seo: {
-      metaTitle: `${item.catalogCode} | FYNE SURFACES`.slice(0, 70),
-      metaDescription: `Shop ${productLabel} by FYNE SURFACES. ${item.size}, approximately ${item.coverage}. Listed for ${item.application.toLowerCase()}.`.slice(0, 170),
+      metaTitle: `${item.catalogCode} | FYNE surfaces`.slice(0, 70),
+      metaDescription: `Shop ${productLabel} by FYNE surfaces. ${item.size}, approximately ${item.coverage}. Listed for ${item.application.toLowerCase()}.`.slice(0, 170),
       keywords: ['premium greenwall', 'artificial wall plants', 'vertical garden tiles', item.catalogCode.toLowerCase()],
     },
     faqs: [
@@ -113,7 +113,7 @@ async function run() {
     isActive: true,
     sortOrder: existingCollection?.sortOrder ?? 20,
     seo: {
-      metaTitle: 'Premium Greenwall Collection | FYNE SURFACES',
+      metaTitle: 'Premium Greenwall Collection | FYNE surfaces',
       metaDescription: 'Shop 20 x 20 inch artificial wall panels for indoor and outdoor spaces. Each tile covers approximately 2.7 sq ft.',
       keywords: ['premium greenwall', 'artificial wall plants', 'vertical garden tiles'],
     },
@@ -130,7 +130,7 @@ async function run() {
   if (!collection.coverImage) {
     const cover = await Product.findOne({ collection: collection._id, 'images.0': { $exists: true } }).sort({ createdAt: 1 }).select('images').lean();
     const firstImage = cover?.images?.[0];
-    if (firstImage) collection.coverImage = { url: firstImage.url, alt: 'Premium artificial greenwall panel from FYNE SURFACES' };
+    if (firstImage) collection.coverImage = { url: firstImage.url, alt: 'Premium artificial greenwall panel from FYNE surfaces' };
     await collection.save();
   }
   console.table(results);

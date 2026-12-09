@@ -1,7 +1,7 @@
 {
   "name": "fyne-surfaces-api",
   "version": "1.0.0",
-  "description": "Backend API + Shopify-like admin backend for FYNE SURFACES (Premium Vertical Garden)",
+  "description": "Backend API + Shopify-like admin backend for FYNE surfaces (Premium Vertical Garden)",
   "private": true,
   "main": "server.js",
   "engines": {

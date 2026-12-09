@@ -7,7 +7,7 @@ const { imageSchema } = require('./schemas/common');
 const settingSchema = new mongoose.Schema(
   {
     key: { type: String, default: 'store', unique: true, immutable: true },
-    storeName: { type: String, default: 'FYNE SURFACES', trim: true, maxlength: 80 },
+    storeName: { type: String, default: 'FYNE surfaces', trim: true, maxlength: 80 },
     tagline: { type: String, default: 'Premium Vertical Garden', trim: true, maxlength: 120 },
     logo: imageSchema,
     contact: {

@@ -30,7 +30,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const c = res.data;
   const filtered = Object.keys(searchParams).length > 0;
   const isSportsGrass = isSportsGrassCollection(c);
-  const title = isSportsGrass ? 'Sports Grass in India | FYNE SURFACES' : c.seo.title;
+  const title = isSportsGrass ? 'Sports Grass in India | FYNE surfaces' : c.seo.title;
   const description = isSportsGrass
     ? 'Artificial sports grass and football turf in India. Compare specs and prices; ask about CC Grass, BellinTurf, wholesale supply and installation support.'
     : c.seo.description;
@@ -101,7 +101,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
           <>Made for active use, <strong>artificial sports grass</strong> offers excellent durability, low maintenance, and an attractive natural grass-like appearance. It helps create a neat and well-maintained sports area without the regular watering, mowing, or upkeep required by natural grass.</>,
           <>Ideal for <strong>football grounds, cricket practice areas, outdoor sports facilities, and multi-purpose playgrounds</strong>, FYNE Sports Grass is a practical solution for residential, commercial, and professional sports spaces.</>,
           <>Discover quality <strong>synthetic sports turf, artificial football grass, and cricket ground grass</strong> designed to make every playing experience more enjoyable.</>,
-          <>Searching for a <strong>CC Grass dealer in India</strong> or a <strong>BellinTurf dealer, supplier, or wholesaler</strong>? Contact FYNE SURFACES to confirm current brand availability, bulk supply options, and delivery for your project location.</>,
+          <>Searching for a <strong>CC Grass dealer in India</strong> or a <strong>BellinTurf dealer, supplier, or wholesaler</strong>? Contact FYNE surfaces to confirm current brand availability, bulk supply options, and delivery for your project location.</>,
           <>For a <strong>football turf installer</strong> or sports turf project, share your location, playing use, and approximate area with our team so we can confirm whether installation support is available for your requirements.</>,
           <>Browse our Sports Grass collection to explore product photos, dimensions, specifications, pricing, and availability. Compare product details and use the available filters to find the right artificial grass solution for your sports and recreational needs.</>,
         ] : [
@@ -110,8 +110,8 @@ export default async function CollectionPage({ params, searchParams }: Props) {
         ]}
       />
       <FaqSection faqs={isSportsGrass ? [
-        { question: 'Where can I find sports grass in India?', answer: 'Browse this FYNE SURFACES collection to compare listed artificial sports grass and football turf products, specifications, prices, and availability.' },
-        { question: 'Does FYNE SURFACES supply CC Grass or BellinTurf?', answer: 'Contact FYNE SURFACES to confirm current CC Grass or BellinTurf availability, supplier details, and wholesale options.' },
+        { question: 'Where can I find sports grass in India?', answer: 'Browse this FYNE surfaces collection to compare listed artificial sports grass and football turf products, specifications, prices, and availability.' },
+        { question: 'Does FYNE surfaces supply CC Grass or BellinTurf?', answer: 'Contact FYNE surfaces to confirm current CC Grass or BellinTurf availability, supplier details, and wholesale options.' },
         { question: 'Can you install football or sports turf?', answer: 'Share your project location, area, and intended use with the team to confirm current installation support.' },
         ...collectionFaqs(c.name, res.pagination.total).slice(0, 9),
       ] : collectionFaqs(c.name, res.pagination.total)} id="collection-faqs" />
